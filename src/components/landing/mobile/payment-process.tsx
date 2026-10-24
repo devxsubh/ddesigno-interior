@@ -21,7 +21,7 @@ export default function PaymentProcess() {
     { percentage: "10%", description: "FINALIZATION", noArrow: true },
   ];
 
-  const ref = useRef(null);
+  const ref = useRef<HTMLDivElement>(null);
 
   const inView = useInView(ref);
 
